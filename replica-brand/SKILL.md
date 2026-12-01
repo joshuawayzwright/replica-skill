@@ -52,9 +52,20 @@ the date it was run. Never write "available" for a check nobody ran.
 | App Store and Play | search the exact name |
 | handles | X, Instagram, TikTok, GitHub |
 | the web | search "name + category" |
+| Australia | IP Australia: Australian Trade Mark Search (search.ipaustralia.gov.au), same classes |
+| AU business name | ASIC business names register (search on asic.gov.au) |
+| .com.au | auDA rules: needs an Australian presence and a link to the name, such as an ABN |
 
 These are screening checks, not legal clearance. Before spending money on
 the name, a trademark lawyer should do a proper search.
+
+## Already have a brand?
+
+If the project already has approved brand rules (for example a
+`BRAND-RULES.md`, a brand lock or a design system), the clone ships under
+that brand instead. Skip the naming and palette steps, use the approved
+logo files unaltered, never invent or redraw a logo, and still run
+`sweep.py` so nothing of the original is left.
 
 ## Step 3: palette
 

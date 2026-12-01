@@ -16,6 +16,17 @@ listing, and put it live on your domain.
 clean-room style. Not its code, its logo, its copy or its content. The
 fine print is at the bottom, and the skills enforce it.
 
+## This fork
+
+Forked from [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)
+(MIT, original licence kept). Changes for Australian sole traders:
+
+- `/replica-brand` adds IP Australia, ASIC business name and `.com.au`
+  checks, and uses an existing approved brand instead of inventing one.
+- `/replica-launch` adds the Australian Consumer Law pricing rules (GST-inclusive
+  prices, fair subscription terms, no "no refunds").
+- `/replica-backend` adds the Spam Act 2003 and Privacy Act 1988 basics.
+
 ## Install
 
 Paste this into Claude:
