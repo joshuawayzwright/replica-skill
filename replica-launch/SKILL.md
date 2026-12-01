@@ -63,6 +63,16 @@ Copy in the brand voice. Run replica-design's contrast check on the page.
   emails, no surprise per-seat jumps.
 - The Stripe products and prices to create (the user creates them).
 
+### Selling in Australia
+
+- Prices shown to consumers are the total price, GST included (the
+  Australian Consumer Law single-price rule). Show "inc. GST".
+- Subscription terms must be fair and clear: unfair contract terms in
+  standard-form contracts carry penalties. Say how renewal, refunds and
+  cancelling work, next to the price.
+- Consumer guarantees can't be excluded. Never write "no refunds".
+- Show the ABN on the site and invoices if the business has one.
+
 ## Step 3: store listing
 
 Fill `listing.json`, then:

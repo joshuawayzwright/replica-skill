@@ -64,6 +64,16 @@ Reads `replica/architecture.md`. Writes migrations and server code, and keeps
 - Jobs for anything time-based (reminders, digests, sync, cleanup) with
   retries and a dead-letter log. Times in UTC, shown in the user's zone.
 
+### Australian rules for email and data
+
+- Marketing email and SMS follow the Spam Act 2003: consent first, say who
+  is sending, and a working unsubscribe that is honoured within five
+  business days. Transactional email (receipts, resets) is exempt only
+  while it stays transactional.
+- Personal information follows the Privacy Act 1988 and the Australian
+  Privacy Principles. Smaller businesses may be exempt, but write a
+  privacy policy anyway: the app stores require one.
+
 ## Integrations
 
 For each integration in the feature matrix: the official API, the OAuth
