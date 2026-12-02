@@ -66,13 +66,37 @@ Reads `replica/architecture.md`. Writes migrations and server code, and keeps
 
 ### Australian rules for email and data
 
-- Marketing email and SMS follow the Spam Act 2003: consent first, say who
-  is sending, and a working unsubscribe that is honoured within five
-  business days. Transactional email (receipts, resets) is exempt only
-  while it stays transactional.
-- Personal information follows the Privacy Act 1988 and the Australian
-  Privacy Principles. Smaller businesses may be exempt, but write a
-  privacy policy anyway: the app stores require one.
+Checked against official sources on 2 December 2026. Screening notes, not
+legal advice.
+
+- **Marketing email and SMS** follow the Spam Act 2003 (ACMA):
+  - Consent first.
+  - Identify the sender, with contact details that stay correct for at
+    least 30 days.
+  - A free unsubscribe that works for 30 days and is honoured within 5
+    working days.
+  - **The unsubscribe can't require logging in or creating an account,** so
+    it can't live only in app settings.
+- **Transactional email** (receipts, password resets) isn't a commercial
+  message. A factual-information-only message needs no consent or
+  unsubscribe but must still identify the sender. Add any promotion and it
+  becomes a commercial message, with all the rules above.
+- **Personal information** follows the Privacy Act 1988 and the Australian
+  Privacy Principles (OAIC):
+  - A business with annual turnover of $3 million or less is usually exempt.
+  - It is still covered if it is a health service provider or trades in
+    personal information.
+  - Write a privacy policy regardless: Google Play requires a privacy policy
+    link in Play Console and inside the app, even for apps that collect no
+    personal data.
+- **Account deletion.** Apps that let people create accounts must offer
+  account and data deletion inside the app, and a web link to request
+  it (Google Play).
+
+Sources: https://www.acma.gov.au/avoid-sending-spam ·
+https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/small-business ·
+https://support.google.com/googleplay/android-developer/answer/10144311 ·
+https://support.google.com/googleplay/android-developer/answer/13327111
 
 ## Integrations
 
