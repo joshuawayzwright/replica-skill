@@ -23,9 +23,12 @@ Forked from [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/r
 
 - `/replica-brand` adds IP Australia, ASIC business name and `.com.au`
   checks, and uses an existing approved brand instead of inventing one.
-- `/replica-launch` adds the Australian Consumer Law pricing rules (GST-inclusive
-  prices, fair subscription terms, no "no refunds").
-- `/replica-backend` adds the Spam Act 2003 and Privacy Act 1988 basics.
+- `/replica-launch` adds the Australian Consumer Law pricing rules (total price
+  including GST when registered, fair subscription terms, no "no refunds").
+- `/replica-backend` adds the Spam Act 2003, Privacy Act 1988 and Google Play
+  account deletion basics.
+- The Australian notes were checked against ACCC, ATO, ACMA, OAIC, IP Australia,
+  ASIC, auDA and Google Play pages on 2 December 2026, with sources in each skill.
 
 ## Install
 

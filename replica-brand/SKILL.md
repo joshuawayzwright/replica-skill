@@ -52,9 +52,9 @@ the date it was run. Never write "available" for a check nobody ran.
 | App Store and Play | search the exact name |
 | handles | X, Instagram, TikTok, GitHub |
 | the web | search "name + category" |
-| Australia | IP Australia: Australian Trade Mark Search (search.ipaustralia.gov.au), same classes |
-| AU business name | ASIC business names register (search on asic.gov.au) |
-| .com.au | auDA rules: needs an Australian presence and a link to the name, such as an ABN |
+| Australia | IP Australia: Australian Trade Mark Search (search.ipaustralia.gov.au/trademarks), in the app's classes |
+| AU business name | ASIC business names register (linked from asic.gov.au; anyone can search) |
+| .com.au | auDA rules: an Australian presence (for example an ABN, or Australian citizenship or residency), and the name must match your legal name, registered business name or Australian trade mark, or have a close and substantial connection to you |
 
 These are screening checks, not legal clearance. Before spending money on
 the name, a trademark lawyer should do a proper search.

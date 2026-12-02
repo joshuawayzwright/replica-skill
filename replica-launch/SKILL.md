@@ -65,13 +65,29 @@ Copy in the brand voice. Run replica-design's contrast check on the page.
 
 ### Selling in Australia
 
-- Prices shown to consumers are the total price, GST included (the
-  Australian Consumer Law single-price rule). Show "inc. GST".
-- Subscription terms must be fair and clear: unfair contract terms in
-  standard-form contracts carry penalties. Say how renewal, refunds and
-  cancelling work, next to the price.
-- Consumer guarantees can't be excluded. Never write "no refunds".
-- Show the ABN on the site and invoices if the business has one.
+Checked against official sources on 2 December 2026. Screening notes, not
+legal advice.
+
+- **Total price.** Show consumers one total price that includes taxes and
+  every unavoidable fee (ACCC, price displays). If the business is
+  registered for GST, that total includes GST and "inc. GST" is fine. If it
+  isn't, don't write "inc. GST". Registration is required from $75,000 GST
+  turnover (ATO).
+- **Fair terms.** Since 9 November 2023, proposing, using or relying on
+  unfair terms in standard-form consumer and small business contracts is
+  banned, with penalties (ACCC). Good practice, not a rule: say how renewal,
+  refunds and cancelling work next to the price.
+- **Consumer guarantees can't be excluded.** Never write "no refunds", or
+  "no refunds after N days" (ACCC).
+- **ABN.** Tax invoices must show the seller's ABN, and only GST-registered
+  businesses issue them (ATO). No official rule found that the ABN must be
+  on the website; showing it builds trust.
+
+Sources: https://www.accc.gov.au/business/pricing/price-displays ·
+https://www.accc.gov.au/business/selling-products-and-services/contracts ·
+https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees ·
+https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst ·
+https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices
 
 ## Step 3: store listing
 
